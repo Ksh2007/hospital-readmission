@@ -2,7 +2,7 @@
 
 Predicts whether a diabetic inpatient will be readmitted within 30 days, so a care team with limited capacity can follow up with the highest-risk patients first.
 
-**Live app:** ADD_STREAMLIT_LINK  |  **API docs:** ADD_RENDER_LINK/docs
+**Live app:** https://hospital-readmission-2qlluycxsbzuimmeelbqoc.streamlit.app/  |  **API docs:** https://hospital-readmission-738e.onrender.com/
 
 > Learning project. Not a clinical tool.
 
